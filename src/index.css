@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #22C55E;
+  --color-bg-app: #F9FAFB;
+  --color-card-bg: #FFFFFF;
+  --color-text-main: #111827;
+  --color-text-muted: #6B7280;
+  --color-accent-light: #DCFCE7;
+  --color-border-subtle: #E5E7EB;
+}
+
+@layer utilities {
+  .scroller-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scroller-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .editorial-shadow {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-[#F1F5F9] text-text-main font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+}
